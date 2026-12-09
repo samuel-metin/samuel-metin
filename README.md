@@ -2,12 +2,7 @@
 
 **Machine Learning Engineer** (ENSIIE engineering degree in Applied Mathematics + MSc Data Science, Université Paris-Saclay). Based in Paris.
 
-## 🔭 Recent work
-
-- **SLB, end-of-studies internship (ML):** designed an automatic interpretation tool for borehole images acquired while drilling, now sold by SLB. Trained a **U-Net segmentation model** on noisy, low-resolution scientific images, and built an **interpretable confidence score** to flag unreliable predictions. *Co-inventor on a patent application.*
-- **Cnam, research internship:** short-term stock volatility forecasting, comparing **GARCH vs LSTM**, plus a small web app to test the models on fresh data.
-
-## 🧪 Selected projects
+## 🔭 Selected projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -19,7 +14,3 @@
 ## 🛠️ Tools
 
 Python · PyTorch · PyTorch Lightning · scikit-learn · OpenCV · TensorBoard
-
-## 📫 Contact
-
-[LinkedIn](https://www.linkedin.com/in/samuel-metin/)
