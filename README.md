@@ -11,10 +11,10 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Self-supervised classification](https://github.com/samuel-metin/REPO-NAME) | CIFAR-10 with only 100 labelled images: SimCLR pre-training then linear probe | PyTorch |
-| [Image captioning](https://github.com/samuel-metin/REPO-NAME) | BLIP fine-tuned to describe dishes from food images | PyTorch |
-| [Anomaly detection](https://github.com/samuel-metin/REPO-NAME) | Auto-encoder trained on healthy machine sounds (DCASE) to detect unseen failures | PyTorch |
-| [Genomic classification](https://github.com/samuel-metin/REPO-NAME) | RAMP data challenge: hierarchical model on high-dimensional data | scikit-learn |
+| [Self-supervised classification](https://github.com/samuel-metin/Deep_Learning_SimCLR) | CIFAR-10 with only 100 labelled images: SimCLR pre-training then linear probe | PyTorch |
+| [Image captioning](https://github.com/samuel-metin/image_captioning) | BLIP fine-tuned to describe dishes from food images | PyTorch |
+| [Anomaly detection](https://github.com/samuel-metin/detection_anomalies_DCASE) | Auto-encoder trained on healthy machine sounds (DCASE) to detect unseen failures | PyTorch |
+| [Genomic classification](https://github.com/samuel-metin/data_challenge_RNA-seq) | RAMP data challenge: hierarchical model on high-dimensional data | scikit-learn |
 
 ## 🛠️ Tools
 
