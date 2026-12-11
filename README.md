@@ -7,9 +7,8 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [Self-supervised classification](https://github.com/samuel-metin/Deep_Learning_SimCLR) | CIFAR-10 with only 100 labelled images: SimCLR pre-training then linear probe | PyTorch |
-| [Anomaly detection](https://github.com/samuel-metin/detection_anomalies_DCASE) | Auto-encoder trained on healthy machine sounds (DCASE) to detect unseen failures | PyTorch |
 | [Fine-grained object detection](https://github.com/samuel-metin/CompVision---Dog-Breeds-Detection) | Faster R-CNN partially fine-tuned on Stanford Dogs to detect 4 breeds | PyTorch |
-| [Image captioning](https://github.com/samuel-metin/image_captioning) | BLIP fine-tuned to describe dishes from food images | PyTorch |
+| [Anomaly detection](https://github.com/samuel-metin/detection_anomalies_DCASE) | Auto-encoder trained on healthy machine sounds (DCASE) to detect unseen failures | PyTorch |
 | [Genomic classification](https://github.com/samuel-metin/data_challenge_RNA-seq) | RAMP data challenge: hierarchical model on high-dimensional data | scikit-learn |
 
 ## 🛠️ Tools
